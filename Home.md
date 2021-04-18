@@ -4,7 +4,7 @@
 * https://ecsite-sample.kohosoda.com (Application Gateway 経由でアクセスする場合)  
 ※AppGW が比較的に高額のため停止させている場合があります。
 
-(参考) [本システムの構成](https://github.com/kohosoda/ECsite_sample/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%A7%8B%E6%88%90)
+(参考) [本システムの構成](https://github.com/kohosoda/ECsite_sample/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%A7%8B%E6%88%90)  
 (参考) [ECサイト画面遷移の概要](https://github.com/kohosoda/ECsite_sample/wiki/EC%E3%82%B5%E3%82%A4%E3%83%88%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E3%81%AE%E6%A6%82%E8%A6%81)
 
 #### ログイン情報
