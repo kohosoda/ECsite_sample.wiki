@@ -1,4 +1,4 @@
-以下にて、Laravelを利用して作成したサイトの URL とログイン情報を載せさせていただきます。
+以下にて、Laravelで作成した簡易ECサイトの URL とログイン情報を載せさせていただきます。
 #### URL
 * http://ecsite-laravel.kohosoda.com (VM へ直接アクセスする場合)  
 * https://ecsite-sample.kohosoda.com (Application Gateway 経由でアクセスする場合)  
