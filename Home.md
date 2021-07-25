@@ -1,5 +1,5 @@
 ## 概要
-PHPフレームワークLaravelを利用して、Microsoft Azure上に簡易ECサイトを作成しました。
+Laravel(+Vue.js)を利用して、Microsoft Azure上に簡易ECサイトを作成しました。
 ![ホーム画面_0510](https://user-images.githubusercontent.com/82363855/117600369-bd06b700-b186-11eb-9133-8233cbec8bf8.png)
 
 以下に、接続用URLとログイン情報を記載します。
