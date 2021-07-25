@@ -7,7 +7,7 @@ Laravel(+Vue.js)を利用して、Microsoft Azure上に簡易ECサイトを作�
 #### URL
 * http://ecsite-laravel.kohosoda.com (VM へ直接アクセスする場合)  
 * https://ecsite-sample.kohosoda.com (Application Gateway 経由でアクセスする場合)  
-※AppGW は比較的に高額のため停止させている場合があります。
+※AppGW は高額のため停止させている場合があります。
 
 #### ログイン情報
 * メールアドレス：test@test.com  
